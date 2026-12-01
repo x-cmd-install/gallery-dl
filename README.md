@@ -24,16 +24,6 @@ Total: **116,357** lines of code across **728** files in the top 5 languages.
 | Bitbake | 1,587 | 0 | 169 | 2 |
 | Yaml | 70 | 22 | 11 | 1 |
 
-## OpenSSF Scorecard
-
-Overall score: **4.5 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **SAST** (0/10) — no SAST tool detected
-
 ## Source
 
 - **Upstream**: <https://github.com/mikf/gallery-dl>
@@ -47,22 +37,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 20,702 · **Forks**: 1,540 · **Open issues**: 7,872 · **Contributors**: 208
+- **Stars**: 20,715 · **Forks**: 1,544 · **Open issues**: 7,875 · **Contributors**: 208
 
 ## Totals (cumulative)
 
-- **Releases**: 218 · **Merged PRs**: 485 · **Open PRs**: 44 · **Closed issues**: 6856 · **Open issues**: 1016 · **Commits**: 8010
+- **Releases**: 218 · **Merged PRs**: 485 · **Open PRs**: 44 · **Closed issues**: 6856 · **Open issues**: 1019 · **Commits**: 8010
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 3 | 0 | 0 | 39 | 23 | 2 |
-| last60d | 2026-10-01 | 7 | 0 | 0 | 83 | 35 | 7 |
-| 90d | 2026-09-01 | 11 | 0 | 0 | 135 | 42 | 11 |
-| last180d | 2026-06-03 | 20 | 0 | 0 | 247 | 65 | 21 |
-| 360d | 2025-12-05 | 33 | 49 | 12 | 835 | 176 | 636 |
-| last720d | 2024-12-10 | 56 | 136 | 21 | 2213 | 371 | 2023 |
+| 30d | 2026-11-01 | 2 | 0 | 0 | 37 | 26 | 2 |
+| last60d | 2026-10-02 | 7 | 0 | 0 | 82 | 38 | 7 |
+| 90d | 2026-09-02 | 11 | 0 | 0 | 130 | 45 | 11 |
+| last180d | 2026-06-04 | 20 | 0 | 0 | 247 | 68 | 21 |
+| 360d | 2025-12-06 | 33 | 49 | 12 | 835 | 179 | 636 |
+| last720d | 2024-12-11 | 56 | 136 | 21 | 2206 | 372 | 2021 |
 
 ## Improve this data
 
@@ -73,4 +63,4 @@ Install metadata for gallery-dl lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:28:29Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:16:09Z._
