@@ -33,26 +33,26 @@ Total: **116,357** lines of code across **728** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.32.21` (2026-11-21)
-- **Last commit**: 2026-11-21
+- **Last commit**: 2026-12-01
 
 ## Popularity
 
-- **Stars**: 20,715 · **Forks**: 1,544 · **Open issues**: 7,875 · **Contributors**: 208
+- **Stars**: 20,730 · **Forks**: 1,545 · **Open issues**: 7,877 · **Contributors**: 208
 
 ## Totals (cumulative)
 
-- **Releases**: 218 · **Merged PRs**: 485 · **Open PRs**: 44 · **Closed issues**: 6856 · **Open issues**: 1019 · **Commits**: 8010
+- **Releases**: 218 · **Merged PRs**: 485 · **Open PRs**: 44 · **Closed issues**: 6858 · **Open issues**: 1019 · **Commits**: 8011
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 2 | 0 | 0 | 37 | 26 | 2 |
-| last60d | 2026-10-02 | 7 | 0 | 0 | 82 | 38 | 7 |
-| 90d | 2026-09-02 | 11 | 0 | 0 | 130 | 45 | 11 |
-| last180d | 2026-06-04 | 20 | 0 | 0 | 247 | 68 | 21 |
-| 360d | 2025-12-06 | 33 | 49 | 12 | 835 | 179 | 636 |
-| last720d | 2024-12-11 | 56 | 136 | 21 | 2206 | 372 | 2021 |
+| 30d | 2026-11-02 | 2 | 0 | 0 | 38 | 27 | 3 |
+| last60d | 2026-10-03 | 7 | 0 | 0 | 81 | 39 | 8 |
+| 90d | 2026-09-03 | 11 | 0 | 0 | 131 | 45 | 12 |
+| last180d | 2026-06-05 | 20 | 0 | 0 | 247 | 69 | 22 |
+| 360d | 2025-12-07 | 33 | 48 | 12 | 835 | 180 | 637 |
+| last720d | 2024-12-12 | 56 | 136 | 21 | 2203 | 373 | 2017 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for gallery-dl lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:16:09Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:49:58Z._
