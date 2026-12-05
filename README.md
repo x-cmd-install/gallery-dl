@@ -32,27 +32,44 @@ Total: **116,357** lines of code across **728** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.32.21` (2026-11-21)
-- **Last commit**: 2026-12-01
+- **Latest**: `v1.32.22` (2026-12-04)
+- **Last commit**: 2026-12-04
 
 ## Popularity
 
-- **Stars**: 20,748 · **Forks**: 1,545 · **Open issues**: 7,878 · **Contributors**: 208
+- **Stars**: 20,765 · **Forks**: 1,544 · **Open issues**: 7,880 · **Contributors**: 208
 
 ## Totals (cumulative)
 
-- **Releases**: 218 · **Merged PRs**: 485 · **Open PRs**: 44 · **Closed issues**: 6858 · **Open issues**: 1020 · **Commits**: 8011
+- **Releases**: 219 · **Merged PRs**: 485 · **Open PRs**: 44 · **Closed issues**: 6860 · **Open issues**: 1020 · **Commits**: 8012
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 2 | 0 | 0 | 35 | 25 | 3 |
-| last60d | 2026-10-05 | 6 | 0 | 0 | 78 | 40 | 8 |
-| 90d | 2026-09-05 | 10 | 0 | 0 | 125 | 46 | 12 |
-| last180d | 2026-06-07 | 19 | 0 | 0 | 245 | 70 | 22 |
-| 360d | 2025-12-09 | 33 | 45 | 11 | 823 | 181 | 637 |
-| last720d | 2024-12-14 | 56 | 136 | 21 | 2196 | 373 | 2013 |
+| 30d | 2026-11-05 | 3 | 0 | 0 | 37 | 24 | 4 |
+| last60d | 2026-10-06 | 7 | 0 | 0 | 78 | 39 | 9 |
+| 90d | 2026-09-06 | 11 | 0 | 0 | 126 | 45 | 13 |
+| last180d | 2026-06-08 | 20 | 0 | 0 | 244 | 69 | 23 |
+| 360d | 2025-12-10 | 34 | 45 | 11 | 816 | 181 | 638 |
+| last720d | 2024-12-15 | 57 | 136 | 21 | 2195 | 373 | 2012 |
+
+## Distribution status
+
+Reported by **127** distros on [repology.org](https://repology.org/project/gallery-dl). **3** are ✅ on the latest upstream release, **110** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.32.21` | ⚠️ outdated |
+| Debian 14 | `1.32.21` | ⚠️ outdated |
+| Debian 13 | `1.29.7` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.31.10` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.26.9` | ⚠️ outdated |
+| Arch | `1.32.21` | ⚠️ outdated |
+| Homebrew | `1.32.21` | ⚠️ outdated |
+| Nix unstable | `1.32.19` | ⚠️ outdated |
+| Void | `1.32.16` | ⚠️ outdated |
+| Alpine edge | `1.32.21` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -63,4 +80,4 @@ Install metadata for gallery-dl lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:45:15Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:10:53Z._
