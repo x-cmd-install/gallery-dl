@@ -37,7 +37,7 @@ Total: **116,357** lines of code across **728** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 20,837 · **Forks**: 1,550 · **Open issues**: 7,892 · **Contributors**: 208
+- **Stars**: 20,847 · **Forks**: 1,550 · **Open issues**: 7,892 · **Contributors**: 208
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **116,357** lines of code across **728** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 3 | 0 | 0 | 38 | 21 | 4 |
-| last60d | 2026-10-11 | 6 | 0 | 0 | 84 | 36 | 8 |
-| 90d | 2026-09-11 | 11 | 0 | 0 | 132 | 42 | 12 |
-| last180d | 2026-06-13 | 20 | 0 | 0 | 250 | 64 | 22 |
-| 360d | 2025-12-15 | 33 | 45 | 11 | 804 | 180 | 604 |
-| last720d | 2024-12-20 | 57 | 136 | 21 | 2192 | 369 | 2003 |
+| 30d | 2026-11-11 | 3 | 0 | 0 | 37 | 20 | 4 |
+| last60d | 2026-10-12 | 6 | 0 | 0 | 82 | 36 | 8 |
+| 90d | 2026-09-12 | 11 | 0 | 0 | 130 | 42 | 12 |
+| last180d | 2026-06-14 | 19 | 0 | 0 | 247 | 63 | 22 |
+| 360d | 2025-12-16 | 33 | 43 | 11 | 802 | 180 | 604 |
+| last720d | 2024-12-21 | 56 | 136 | 21 | 2189 | 369 | 2001 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for gallery-dl lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:18:05Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:46:50Z._
