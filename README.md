@@ -24,6 +24,16 @@ Total: **116,357** lines of code across **728** files in the top 5 languages.
 | Bitbake | 1,587 | 0 | 169 | 2 |
 | Yaml | 70 | 22 | 11 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **4.5 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **SAST** (0/10) — no SAST tool detected
+
 ## Source
 
 - **Upstream**: <https://github.com/mikf/gallery-dl>
@@ -37,22 +47,22 @@ Total: **116,357** lines of code across **728** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 20,863 · **Forks**: 1,550 · **Open issues**: 7,893 · **Contributors**: 208
+- **Stars**: 20,870 · **Forks**: 1,551 · **Open issues**: 7,898 · **Contributors**: 208
 
 ## Totals (cumulative)
 
-- **Releases**: 219 · **Merged PRs**: 485 · **Open PRs**: 44 · **Closed issues**: 6875 · **Open issues**: 1018 · **Commits**: 8012
+- **Releases**: 219 · **Merged PRs**: 485 · **Open PRs**: 44 · **Closed issues**: 6877 · **Open issues**: 1021 · **Commits**: 8012
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 3 | 0 | 0 | 36 | 20 | 4 |
-| last60d | 2026-10-13 | 6 | 0 | 0 | 82 | 35 | 8 |
-| 90d | 2026-09-13 | 10 | 0 | 0 | 130 | 43 | 12 |
-| last180d | 2026-06-15 | 19 | 0 | 0 | 246 | 64 | 22 |
-| 360d | 2025-12-17 | 33 | 43 | 11 | 799 | 181 | 604 |
-| last720d | 2024-12-22 | 56 | 135 | 21 | 2187 | 369 | 2000 |
+| 30d | 2026-11-13 | 3 | 0 | 0 | 36 | 23 | 3 |
+| last60d | 2026-10-14 | 6 | 0 | 0 | 83 | 38 | 7 |
+| 90d | 2026-09-14 | 10 | 0 | 0 | 130 | 46 | 11 |
+| last180d | 2026-06-16 | 19 | 0 | 0 | 246 | 67 | 21 |
+| 360d | 2025-12-18 | 33 | 43 | 11 | 797 | 182 | 579 |
+| last720d | 2024-12-23 | 56 | 135 | 21 | 2185 | 372 | 1998 |
 
 ## Improve this data
 
@@ -63,4 +73,4 @@ Install metadata for gallery-dl lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:09:48Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:38:25Z._
