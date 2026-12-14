@@ -24,16 +24,6 @@ Total: **116,357** lines of code across **728** files in the top 5 languages.
 | Bitbake | 1,587 | 0 | 169 | 2 |
 | Yaml | 70 | 22 | 11 | 1 |
 
-## OpenSSF Scorecard
-
-Overall score: **4.5 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **SAST** (0/10) — no SAST tool detected
-
 ## Source
 
 - **Upstream**: <https://github.com/mikf/gallery-dl>
@@ -47,22 +37,39 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 20,870 · **Forks**: 1,551 · **Open issues**: 7,898 · **Contributors**: 208
+- **Stars**: 20,886 · **Forks**: 1,551 · **Open issues**: 7,899 · **Contributors**: 208
 
 ## Totals (cumulative)
 
-- **Releases**: 219 · **Merged PRs**: 485 · **Open PRs**: 44 · **Closed issues**: 6877 · **Open issues**: 1021 · **Commits**: 8012
+- **Releases**: 219 · **Merged PRs**: 485 · **Open PRs**: 44 · **Closed issues**: 6879 · **Open issues**: 1020 · **Commits**: 8012
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 3 | 0 | 0 | 36 | 23 | 3 |
-| last60d | 2026-10-14 | 6 | 0 | 0 | 83 | 38 | 7 |
-| 90d | 2026-09-14 | 10 | 0 | 0 | 130 | 46 | 11 |
-| last180d | 2026-06-16 | 19 | 0 | 0 | 246 | 67 | 21 |
-| 360d | 2025-12-18 | 33 | 43 | 11 | 797 | 182 | 579 |
-| last720d | 2024-12-23 | 56 | 135 | 21 | 2185 | 372 | 1998 |
+| 30d | 2026-11-14 | 3 | 0 | 0 | 37 | 22 | 3 |
+| last60d | 2026-10-15 | 6 | 0 | 0 | 83 | 37 | 7 |
+| 90d | 2026-09-15 | 10 | 0 | 0 | 132 | 45 | 11 |
+| last180d | 2026-06-17 | 19 | 0 | 0 | 245 | 66 | 21 |
+| 360d | 2025-12-19 | 33 | 43 | 11 | 797 | 180 | 579 |
+| last720d | 2024-12-24 | 56 | 135 | 21 | 2181 | 371 | 1997 |
+
+## Distribution status
+
+Reported by **132** distros on [repology.org](https://repology.org/project/gallery-dl). **22** are ✅ on the latest upstream release, **96** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.32.22` | ✅ latest |
+| Debian 14 | `1.32.22` | ✅ latest |
+| Debian 13 | `1.29.7` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.31.10` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.26.9` | ⚠️ outdated |
+| Arch | `1.32.22` | ✅ latest |
+| Homebrew | `1.32.22` | ✅ latest |
+| Nix unstable | `1.32.19` | ⚠️ outdated |
+| Void | `1.32.16` | ⚠️ outdated |
+| Alpine edge | `1.32.22` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +80,4 @@ Install metadata for gallery-dl lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:38:25Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:54:58Z._
