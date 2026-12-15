@@ -24,6 +24,16 @@ x install gallery-dl
 | Bitbake | 1,587 | 0 | 169 | 2 |
 | Yaml | 70 | 22 | 11 | 1 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **4.5 / 10**
+
+评分最低的几项:
+
+- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **SAST** (0/10) — no SAST tool detected
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/mikf/gallery-dl>
@@ -37,39 +47,22 @@ x install gallery-dl
 
 ## 流行度
 
-- **Star**: 20,886 · **Fork**: 1,551 · **开放 issue**: 7,899 · **贡献者**: 208
+- **Star**: 20,902 · **Fork**: 1,550 · **开放 issue**: 7,900 · **贡献者**: 208
 
 ## 累计统计
 
-- **发布数**: 219 · **已合并 PR**: 485 · **开放 PR**: 44 · **已关闭 issue**: 6879 · **开放 issue**: 1020 · **提交数**: 8012
+- **发布数**: 219 · **已合并 PR**: 485 · **开放 PR**: 44 · **已关闭 issue**: 6879 · **开放 issue**: 1021 · **提交数**: 8012
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 3 | 0 | 0 | 37 | 22 | 3 |
-| last60d | 2026-10-15 | 6 | 0 | 0 | 83 | 37 | 7 |
-| 90d | 2026-09-15 | 10 | 0 | 0 | 132 | 45 | 11 |
-| last180d | 2026-06-17 | 19 | 0 | 0 | 245 | 66 | 21 |
-| 360d | 2025-12-19 | 33 | 43 | 11 | 797 | 180 | 579 |
-| last720d | 2024-12-24 | 56 | 135 | 21 | 2181 | 371 | 1997 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/gallery-dl) 上共有 **132** 个发行版报告此项目。**22** 个 ✅ 已是最新上游版本，**96** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `1.32.22` | ✅ latest |
-| Debian 14 | `1.32.22` | ✅ latest |
-| Debian 13 | `1.29.7` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.31.10` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.26.9` | ⚠️ outdated |
-| Arch | `1.32.22` | ✅ latest |
-| Homebrew | `1.32.22` | ✅ latest |
-| Nix unstable | `1.32.19` | ⚠️ outdated |
-| Void | `1.32.16` | ⚠️ outdated |
-| Alpine edge | `1.32.22` | ✅ latest |
+| 30d | 2026-11-15 | 2 | 0 | 0 | 36 | 23 | 3 |
+| last60d | 2026-10-16 | 6 | 0 | 0 | 82 | 37 | 7 |
+| 90d | 2026-09-16 | 10 | 0 | 0 | 131 | 46 | 11 |
+| last180d | 2026-06-18 | 19 | 0 | 0 | 243 | 67 | 21 |
+| 360d | 2025-12-20 | 33 | 43 | 11 | 797 | 181 | 579 |
+| last720d | 2024-12-25 | 56 | 135 | 21 | 2175 | 370 | 1995 |
 
 ## 改进这些数据
 
@@ -80,4 +73,4 @@ gallery-dl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T14:54:59Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T20:29:46Z._
