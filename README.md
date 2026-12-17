@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 20,904 · **Forks**: 1,550 · **Open issues**: 7,901 · **Contributors**: 208
+- **Stars**: 20,912 · **Forks**: 1,553 · **Open issues**: 7,904 · **Contributors**: 208
 
 ## Totals (cumulative)
 
-- **Releases**: 219 · **Merged PRs**: 485 · **Open PRs**: 44 · **Closed issues**: 6880 · **Open issues**: 1021 · **Commits**: 8012
+- **Releases**: 219 · **Merged PRs**: 485 · **Open PRs**: 44 · **Closed issues**: 6880 · **Open issues**: 1024 · **Commits**: 8012
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 2 | 0 | 0 | 36 | 21 | 3 |
-| last60d | 2026-10-17 | 6 | 0 | 0 | 83 | 36 | 7 |
-| 90d | 2026-09-17 | 10 | 0 | 0 | 131 | 46 | 11 |
-| last180d | 2026-06-19 | 19 | 0 | 0 | 241 | 67 | 21 |
-| 360d | 2025-12-21 | 32 | 43 | 11 | 794 | 180 | 579 |
-| last720d | 2024-12-26 | 56 | 135 | 21 | 2171 | 370 | 1993 |
+| 30d | 2026-11-17 | 2 | 0 | 0 | 35 | 24 | 3 |
+| last60d | 2026-10-18 | 5 | 0 | 0 | 81 | 39 | 7 |
+| 90d | 2026-09-18 | 10 | 0 | 0 | 130 | 48 | 11 |
+| last180d | 2026-06-20 | 19 | 0 | 0 | 241 | 70 | 21 |
+| 360d | 2025-12-22 | 32 | 43 | 10 | 790 | 183 | 579 |
+| last720d | 2024-12-27 | 56 | 135 | 21 | 2168 | 372 | 1991 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for gallery-dl lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T13:09:50Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T09:04:19Z._
