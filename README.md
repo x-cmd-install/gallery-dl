@@ -47,22 +47,39 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 20,945 · **Forks**: 1,554 · **Open issues**: 7,909 · **Contributors**: 208
+- **Stars**: 20,955 · **Forks**: 1,555 · **Open issues**: 7,912 · **Contributors**: 208
 
 ## Totals (cumulative)
 
-- **Releases**: 219 · **Merged PRs**: 485 · **Open PRs**: 44 · **Closed issues**: 6881 · **Open issues**: 1028 · **Commits**: 8012
+- **Releases**: 219 · **Merged PRs**: 485 · **Open PRs**: 44 · **Closed issues**: 6881 · **Open issues**: 1031 · **Commits**: 8012
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 2 | 0 | 0 | 29 | 27 | 2 |
-| last60d | 2026-10-21 | 5 | 0 | 0 | 80 | 42 | 5 |
-| 90d | 2026-09-21 | 9 | 0 | 0 | 128 | 50 | 10 |
-| last180d | 2026-06-23 | 18 | 0 | 0 | 238 | 74 | 21 |
-| 360d | 2025-12-25 | 32 | 42 | 10 | 781 | 187 | 554 |
-| last720d | 2024-12-30 | 56 | 135 | 21 | 2164 | 376 | 1988 |
+| 30d | 2026-11-21 | 2 | 0 | 0 | 29 | 30 | 2 |
+| last60d | 2026-10-22 | 5 | 0 | 0 | 75 | 45 | 5 |
+| 90d | 2026-09-22 | 9 | 0 | 0 | 123 | 53 | 10 |
+| last180d | 2026-06-24 | 18 | 0 | 0 | 237 | 77 | 21 |
+| 360d | 2025-12-26 | 32 | 42 | 10 | 777 | 189 | 554 |
+| last720d | 2024-12-31 | 56 | 135 | 21 | 2162 | 378 | 1988 |
+
+## Distribution status
+
+Reported by **132** distros on [repology.org](https://repology.org/project/gallery-dl). **31** are ✅ on the latest upstream release, **87** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.32.22` | ✅ latest |
+| Debian 14 | `1.32.22` | ✅ latest |
+| Debian 13 | `1.29.7` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.31.10` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.26.9` | ⚠️ outdated |
+| Arch | `1.32.22` | ✅ latest |
+| Homebrew | `1.32.22` | ✅ latest |
+| Nix unstable | `1.32.19` | ⚠️ outdated |
+| Void | `1.32.16` | ⚠️ outdated |
+| Alpine edge | `1.32.22` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +90,4 @@ Install metadata for gallery-dl lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:24:43Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:07:47Z._
