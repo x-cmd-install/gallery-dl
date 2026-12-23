@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.32.22` (2026-12-04)
-- **Last commit**: 2026-12-04
+- **Latest**: `v1.32.23` (2026-12-22)
+- **Last commit**: 2026-12-22
 
 ## Popularity
 
-- **Stars**: 20,965 · **Forks**: 1,555 · **Open issues**: 7,914 · **Contributors**: 208
+- **Stars**: 20,975 · **Forks**: 1,556 · **Open issues**: 7,914 · **Contributors**: 208
 
 ## Totals (cumulative)
 
-- **Releases**: 219 · **Merged PRs**: 485 · **Open PRs**: 44 · **Closed issues**: 6883 · **Open issues**: 1031 · **Commits**: 8012
+- **Releases**: 220 · **Merged PRs**: 485 · **Open PRs**: 44 · **Closed issues**: 6892 · **Open issues**: 1022 · **Commits**: 8013
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 0 | 0 | 31 | 30 | 2 |
-| last60d | 2026-10-23 | 5 | 0 | 0 | 76 | 45 | 5 |
-| 90d | 2026-09-23 | 9 | 0 | 0 | 125 | 53 | 10 |
-| last180d | 2026-06-25 | 18 | 0 | 0 | 235 | 76 | 21 |
-| 360d | 2025-12-27 | 32 | 42 | 9 | 778 | 188 | 554 |
-| last720d | 2025-01-01 | 56 | 135 | 21 | 2162 | 378 | 1988 |
+| 30d | 2026-11-23 | 2 | 0 | 0 | 35 | 26 | 3 |
+| last60d | 2026-10-24 | 6 | 0 | 0 | 81 | 38 | 6 |
+| 90d | 2026-09-24 | 10 | 0 | 0 | 127 | 47 | 11 |
+| last180d | 2026-06-26 | 19 | 0 | 0 | 240 | 69 | 22 |
+| 360d | 2025-12-28 | 33 | 42 | 9 | 781 | 181 | 555 |
+| last720d | 2025-01-02 | 57 | 135 | 21 | 2169 | 369 | 1989 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for gallery-dl lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:33:32Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:20:28Z._
