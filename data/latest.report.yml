@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.32.23"
   latestRelease: "v1.32.23"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:22:03Z
+  collectedAt: 2027-01-02T06:52:36Z
 timeline:
   created: 2014-10-12
   lastCommit: 2026-12-22
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-12-22
   lastPrerelease: 
 popularity:
-  star: 21074
+  star: 21088
   watcher: 178
   fork: 1564
   release: 220
   contributor: 208
   pullRequest: 745
-  issue: 7933
+  issue: 7936
 language:
   Python: 4309973
   Shell: 71349
@@ -30,63 +30,63 @@ language:
 totalBytes: 4384233
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 2
     mergedPR: 0
     openPR: 0
-    closedIssue: 30
+    closedIssue: 32
     openIssue: 27
     commit: 2
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 4
     mergedPR: 0
     openPR: 0
     closedIssue: 78
-    openIssue: 44
+    openIssue: 45
     commit: 5
   last90d:
-    since: 2026-10-03
-    release: 9
+    since: 2026-10-04
+    release: 8
     mergedPR: 0
     openPR: 0
     closedIssue: 121
-    openIssue: 56
+    openIssue: 57
     commit: 10
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 18
     mergedPR: 0
     openPR: 0
-    closedIssue: 233
-    openIssue: 77
+    closedIssue: 232
+    openIssue: 78
     commit: 21
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 32
-    mergedPR: 38
+    mergedPR: 37
     openPR: 9
-    closedIssue: 758
-    openIssue: 180
+    closedIssue: 755
+    openIssue: 181
     commit: 526
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 56
     mergedPR: 132
     openPR: 21
-    closedIssue: 2148
+    closedIssue: 2145
     openIssue: 373
-    commit: 1963
+    commit: 1962
 total:
   release: 220
   mergedPR: 485
   openPR: 44
-  closedIssue: 6902
-  openIssue: 1031
+  closedIssue: 6904
+  openIssue: 1032
   commit: 8013
 ---
 path: /home/runner/.x-repo/github.com/mikf/gallery-dl
-collectedAt: 2027-01-01T07:22:08Z
+collectedAt: 2027-01-02T06:52:40Z
 loc:
   Python:
     code: 103819
